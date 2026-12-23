@@ -1,0 +1,10 @@
+
+
+OsName        : Microsoft Windows Server 2022 Standard Evaluation
+OsVersion     : 10.0.20348
+OsBuildNumber : 20348
+CsName        : DC01
+CsDomain      : nistlab.local
+
+
+
